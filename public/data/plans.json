@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2025-12-04T00:00:00Z",
+  "sources": {
+    "copilot": "https://github.com/features/copilot#pricing",
+    "cursor": "https://www.cursor.com/pricing",
+    "claudeCode": "https://www.anthropic.com/claude-code",
+    "windsurf": "https://www.windsurf.ai/pricing"
+  },
+  "plans": [
+    {
+      "id": "copilot-individual-monthly",
+      "tool": "copilot",
+      "name": "Individual",
+      "priceUsd": 10,
+      "billingPeriod": "monthly",
+      "features": [
+        "IDE completions and chat for personal use",
+        "Editor integrations (VS Code, JetBrains, Neovim)",
+        "Copilot Mobile and CLI access"
+      ],
+      "limits": "Fair-use rate limits; personal accounts only"
+    },
+    {
+      "id": "copilot-individual-annual",
+      "tool": "copilot",
+      "name": "Individual (annual)",
+      "priceUsd": 100,
+      "billingPeriod": "annual",
+      "features": [
+        "Same benefits as Individual",
+        "Annual billing discount vs monthly",
+        "Includes personal policy controls"
+      ],
+      "limits": "Fair-use rate limits; personal accounts only"
+    },
+    {
+      "id": "copilot-business-monthly",
+      "tool": "copilot",
+      "name": "Business",
+      "priceUsd": 19,
+      "billingPeriod": "monthly",
+      "features": [
+        "SSO/Entra ID and centralized seat management",
+        "Organization policy controls and audit logs",
+        "Prompt safeguards: secret filtering and IP indemnity"
+      ],
+      "limits": "Per-seat pricing; subject to org-wide rate limiting"
+    },
+    {
+      "id": "copilot-enterprise-monthly",
+      "tool": "copilot",
+      "name": "Enterprise",
+      "priceUsd": 39,
+      "billingPeriod": "monthly",
+      "features": [
+        "All Business capabilities plus tenant restrictions",
+        "Copilot Enterprise chat with repo-aware context",
+        "Advanced compliance, audit, and policy tooling"
+      ],
+      "limits": "Per-seat pricing; enterprise support required"
+    },
+    {
+      "id": "cursor-free",
+      "tool": "cursor",
+      "name": "Free",
+      "priceUsd": 0,
+      "billingPeriod": "monthly",
+      "features": [
+        "Editor with AI completions and chat",
+        "Limited daily GPT-4o/experimental runs",
+        "Shared rate limits across chat and composer"
+      ],
+      "limits": "Daily AI cap; no team management"
+    },
+    {
+      "id": "cursor-pro-monthly",
+      "tool": "cursor",
+      "name": "Pro",
+      "priceUsd": 20,
+      "billingPeriod": "monthly",
+      "features": [
+        "Higher limits on GPT-4o/experimental models",
+        "Long-context composer for large code edits",
+        "Priority queueing for completions and chat"
+      ],
+      "limits": "Per-user billing; generous but capped daily requests"
+    },
+    {
+      "id": "cursor-pro-annual",
+      "tool": "cursor",
+      "name": "Pro (annual)",
+      "priceUsd": 180,
+      "billingPeriod": "annual",
+      "features": [
+        "All Pro features with annual discount",
+        "Priority access to new model rollouts",
+        "Shared cursor rules and templates"
+      ],
+      "limits": "Per-user annual billing; generous but capped daily requests"
+    },
+    {
+      "id": "cursor-team-monthly",
+      "tool": "cursor",
+      "name": "Team",
+      "priceUsd": 40,
+      "billingPeriod": "monthly",
+      "features": [
+        "Seat management with consolidated billing",
+        "Team prompts, rules, and policies",
+        "Higher org-wide limits and support"
+      ],
+      "limits": "Per-seat billing; pooled usage caps"
+    },
+    {
+      "id": "claude-code-pro",
+      "tool": "claude-code",
+      "name": "Claude Pro",
+      "priceUsd": 20,
+      "billingPeriod": "monthly",
+      "features": [
+        "Claude Code desktop with Anthropic models",
+        "Expanded context window for repositories",
+        "Fast lane for Claude 3.5 Sonnet"
+      ],
+      "limits": "Per-user metered requests; higher cap than free"
+    },
+    {
+      "id": "claude-code-team",
+      "tool": "claude-code",
+      "name": "Claude Team",
+      "priceUsd": 30,
+      "billingPeriod": "monthly",
+      "features": [
+        "Seat management and shared billing",
+        "Increased rate limits over Pro",
+        "Admin controls for projects and data retention"
+      ],
+      "limits": "Per-seat monthly billing; team-level quotas"
+    },
+    {
+      "id": "claude-code-enterprise",
+      "tool": "claude-code",
+      "name": "Claude Enterprise",
+      "priceUsd": 50,
+      "billingPeriod": "monthly",
+      "features": [
+        "Dedicated tenancy and SOC2/ISO compliance",
+        "Custom model routing and VPC connectivity",
+        "Priority support and onboarding"
+      ],
+      "limits": "Enterprise contract; custom throughput"
+    },
+    {
+      "id": "windsurf-free",
+      "tool": "windsurf",
+      "name": "Free",
+      "priceUsd": 0,
+      "billingPeriod": "monthly",
+      "features": [
+        "Windsurf editor with Copilot-style completions",
+        "Limited daily AI actions (chat and agents)",
+        "Community support"
+      ],
+      "limits": "Daily cap on AI actions; no team controls"
+    },
+    {
+      "id": "windsurf-pro-monthly",
+      "tool": "windsurf",
+      "name": "Pro",
+      "priceUsd": 25,
+      "billingPeriod": "monthly",
+      "features": [
+        "Higher limits for chat, edit agents, and context",
+        "Access to premium models for coding sessions",
+        "Local + cloud index for larger repos"
+      ],
+      "limits": "Per-user monthly billing; soft daily caps"
+    },
+    {
+      "id": "windsurf-pro-annual",
+      "tool": "windsurf",
+      "name": "Pro (annual)",
+      "priceUsd": 240,
+      "billingPeriod": "annual",
+      "features": [
+        "All Pro features with annual discount",
+        "Priority access to new features",
+        "Commercial-use license included"
+      ],
+      "limits": "Per-user annual billing; soft daily caps"
+    }
+  ]
+}
+
